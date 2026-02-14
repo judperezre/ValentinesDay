@@ -1,0 +1,42 @@
+:host {
+  display: block;
+}
+
+.ocean-container > * {
+  height: 100vh;
+  width: 100%;
+}
+
+@keyframes floatArrow {
+  0% { transform: translate(-50%, 0); }
+  50% { transform: translate(-50%, 8px); }
+  100% { transform: translate(-50%, 0); }
+}
+
+.dive-button {
+  animation: floatArrow 2s ease-in-out infinite;
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 40px;
+  border: none;
+  background: rgba(0, 30, 60, 0.8);
+  backdrop-filter: blur(6px);
+  color: white;
+  cursor: pointer;
+  z-index: 1000;
+  transition: all 0.3s ease;
+}
+
+.dive-button:hover {
+  transform: translateX(-50%) scale(1.1);
+}
+
+.dive-button:active {
+  transform: translateX(-50%) scale(0.95);
+}
+
+

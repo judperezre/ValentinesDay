@@ -1,0 +1,12 @@
+@for (memory of memories; track memory; let i = $index) {
+  <section class="memory-section" [attr.id]="'memory-' + i">
+
+  <div class="memory">
+     <img [src]="memory.image" alt="recuerdo" />
+    <div class="memory-text">
+      {{ memory.text }}
+    </div>
+  </div>
+
+  </section>
+}

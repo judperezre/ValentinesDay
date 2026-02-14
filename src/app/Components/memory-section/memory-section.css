@@ -1,0 +1,64 @@
+.memory-section {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 100px 20px;
+  background-image: url('/assets/ocean-texture.png'); /* opcional */
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+  overflow: visible;
+}
+
+.memory {
+  margin: 0 auto;
+  width: 720px;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+}
+
+.memory.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.memory img {
+  width: 100%;
+  display: block;
+  position: relative;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  z-index: 1;
+}
+
+.memory:nth-child(odd) {
+  transform: translateY(-42px);
+}
+
+.memory:nth-child(even) {
+  transform: translateY(-20px);
+}
+
+/* Caja del texto */
+.memory-text {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+  
+  width: 80%;
+  padding: 25px;
+
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+
+  text-align: center;
+  border-radius: 15px;
+
+  font-size: 1.2rem;
+  z-index: 10;
+}
+
+
